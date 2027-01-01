@@ -19,8 +19,8 @@
   <text x="66" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="bold" fill="#E8E5DB">tramavelo</text>
   <text x="66" y="130" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">CPU renderer for glTF scenes in Rust. Frame sequences,</text><text x="66" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">2D motion graphics, depth of field, bloom and grain.</text><text x="66" y="186" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">No GPU required.</text>
   <g>
-    <rect x="66" y="231" width="265" height="32" rx="16" fill="none" stroke="#4CC9F0" stroke-width="1.5" opacity="0.9"/>
-    <text x="79" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#4CC9F0" letter-spacing="1">v0.5.0 · ON CRATES.IO</text>
-    <text x="379" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A8A398" letter-spacing="2">PUBLIC</text>
+    <rect x="66" y="231" width="298" height="32" rx="16" fill="none" stroke="#4CC9F0" stroke-width="1.5" opacity="0.9"/>
+    <text x="215" y="253" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#4CC9F0" letter-spacing="1">v0.5.0 · ON CRATES.IO</text>
+    <text x="386" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A8A398" letter-spacing="2">PUBLIC</text>
   </g>
 </svg>

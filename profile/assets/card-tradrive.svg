@@ -19,8 +19,8 @@
   <text x="86" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="bold" fill="#E8E5DB">Tra-DRIVE</text>
   <text x="86" y="120" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="23" fill="#A8A398">ECU calibration suite in Rust: map editor, encrypted backups and an</text><text x="86" y="151" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="23" fill="#A8A398">ISO-TP / OBD-II / SocketCAN / ELM327 / J2534 link layer.</text>
   <g>
-    <rect x="86" y="182" width="393" height="34" rx="17" fill="none" stroke="#FF9F45" stroke-width="1.6" opacity="0.9"/>
-    <text x="100" y="205" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#FF9F45" letter-spacing="1">PHASE 1 · NOT TESTED IN A CAR</text>
-    <text x="521" y="205" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#A8A398" letter-spacing="2">PRIVATE · FLASHING DISABLED</text>
+    <rect x="86" y="182" width="423" height="34" rx="17" fill="none" stroke="#FF9F45" stroke-width="1.6" opacity="0.9"/>
+    <text x="297" y="205" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#FF9F45" letter-spacing="1">PHASE 1 · NOT TESTED IN A CAR</text>
+    <text x="533" y="205" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#A8A398" letter-spacing="2">PRIVATE · FLASHING DISABLED</text>
   </g>
 </svg>
