@@ -1,42 +1,45 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/logo.jpg" width="170" alt="Avelia Studio">
-
-# Avelia Studio
-
-**Software de escritorio que hace una cosa y la hace bien.**
-Pago único. Todo en tu ordenador. Sin cuentas y sin suscripción.
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/logo.jpg" width="110" alt="Avelia Studio">
 
 </div>
 
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/banner.svg" width="100%" alt="Avelia Studio — desktop software, built one thing at a time">
+
 ---
 
-## Productos
+## Products
 
-| Producto | Qué hace | Estado |
-| :-- | :-- | :-- |
-| **Avelia Loc** | Localización de juegos: traduce los textos con contexto, comprueba que nada se rompa (marcadores, desbordes, glosario, plurales) y los devuelve listos para Godot, Unity y Unreal. Con tu propia clave de IA, sin cobro por palabra. | En construcción |
-| **Avelia Clean** | Limpieza de voz: quita ruido, pitidos y siseo, deja el volumen de publicación y procesa carpetas enteras. | En construcción |
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg" width="100%" alt="Avelia Loc — game localization, in development">
 
-## Cómo trabajamos
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg" width="100%" alt="Avelia Clean — voice cleanup, in development">
 
-- **Pago único.** Lo compras una vez y es tuyo. Nada de suscripciones.
-- **Todo local.** El audio nunca sale de tu ordenador. Avelia Loc solo manda el texto al proveedor de IA que tú elijas, con tu propia clave.
-- **Actualizaciones 1.x gratis.** Sin letra pequeña.
-- **Linux primero.** Zorin, Ubuntu y derivados.
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
 
-## Repositorios públicos
+## Engines and tools
 
-| Repositorio | Qué es |
+| | |
 | :-- | :-- |
-| [tramavelo](https://github.com/Avelia-Studio/tramavelo) | Renderizador de escenas glTF en CPU, escrito en Rust |
-| [tramavelo-ease](https://github.com/Avelia-Studio/tramavelo-ease) | Curvas de interpolación y pistas de keyframes |
+| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo.svg" width="100%" alt="tramavelo"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo-ease.svg" width="100%" alt="tramavelo-ease"> |
+| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-aetherglyph.svg" width="100%" alt="AetherGlyph"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-megacore.svg" width="100%" alt="megacore"> |
 
-Los productos se publican aquí cuando están listos.
+## How we build
 
-## Contacto
+Everything runs on your own machine: rendering, simulation and audio processing are CPU-first and need no GPU. Nothing is uploaded in the background. Avelia Loc sends only text, and only to the AI provider you pick with your own key.
 
-Dudas e incidencias: la pestaña *Issues* del repositorio que corresponda.
+Avelia products are a one-time purchase, with 1.x updates included.
+
+## Repositories
+
+| Project | Repo |
+| :-- | :-- |
+| tramavelo | [Avelia-Studio/tramavelo](https://github.com/Avelia-Studio/tramavelo) |
+| tramavelo-ease | [Avelia-Studio/tramavelo-ease](https://github.com/Avelia-Studio/tramavelo-ease) |
+| Avelia Loc, Avelia Clean, Tra-DRIVE, AetherGlyph, megacore | Private for now |
+
+## Contact
+
+Questions and bug reports: the *Issues* tab of the matching repository.
 
 ---
 
