@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="285" viewBox="0 0 760 285" role="img" aria-label="tramavelo">
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1913"/>
+      <stop offset="1" stop-color="#12110D"/>
+    </linearGradient>
+    <linearGradient id="gacc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4CC9F0"/>
+      <stop offset="1" stop-color="#2A9DBF"/>
+    </linearGradient>
+    <radialGradient id="gglow" cx="0.5" cy="0.0" r="0.8">
+      <stop offset="0" stop-color="#4CC9F0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4CC9F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="760" height="285" rx="16" fill="url(#gbg)" stroke="#2C2A22" stroke-width="1"/>
+  <rect width="760" height="285" rx="16" fill="url(#gglow)"/>
+  <rect x="0" y="0" width="760" height="6" rx="3" fill="url(#gacc)"/>
+  <text x="66" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="bold" fill="#E8E5DB">tramavelo</text>
+  <text x="66" y="130" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">CPU renderer for glTF scenes in Rust. Frame sequences,</text><text x="66" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">2D motion graphics, depth of field, bloom and grain.</text><text x="66" y="186" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">No GPU required.</text>
+  <g>
+    <rect x="66" y="231" width="230" height="32" rx="16" fill="none" stroke="#4CC9F0" stroke-width="1.5" opacity="0.9"/>
+    <text x="73" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#4CC9F0" letter-spacing="1">v0.5.0 · ON CRATES.IO</text>
+    <text x="314" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A8A398" letter-spacing="2">PUBLIC</text>
+  </g>
+</svg>
