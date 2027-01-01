@@ -10,11 +10,13 @@
 
 ## Products
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg?v=5" width="100%" alt="Avelia Loc — game localization, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc-v2.svg" width="100%" alt="Avelia Loc — game localization for Linux, on sale">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg?v=5" width="100%" alt="Avelia Clean — voice cleanup, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean-v2.svg" width="100%" alt="Avelia Clean — voice cleanup for Linux, on sale">
 
 <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg?v=5" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
+
+**On sale now, for Linux:** [Avelia Loc](https://aveliastudio.gumroad.com/l/avelia-loc) and [Avelia Clean](https://aveliastudio.gumroad.com/l/ejqpah). One-time purchase, 1.x updates included.
 
 ## Engines and tools
 
@@ -29,8 +31,6 @@
 ## How we build
 
 Everything runs on your own machine: rendering, simulation and audio processing are CPU-first and need no GPU. Nothing is uploaded in the background. Avelia Loc sends only text, and only to the AI provider you pick with your own key.
-
-Avelia products are a one-time purchase, with 1.x updates included.
 
 ## Repositories
 
