@@ -13,10 +13,10 @@ Pago único. Todo en tu ordenador. Sin cuentas y sin suscripción.
 
 ## Productos
 
-| | Producto | Qué hace | Estado |
-| :-- | :-- | :-- | :-- |
-| 🎮 | **Avelia Loc** | Localización de juegos: traduce los textos con contexto, comprueba que nada se rompa (marcadores, desbordes, glosario, plurales) y los devuelve listos para Godot, Unity y Unreal. Con tu propia clave de IA, sin cobro por palabra. | En construcción |
-| 🎙️ | **Avelia Clean** | Limpieza de voz: quita ruido, pitidos y siseo, deja el volumen de publicación y procesa carpetas enteras. | En construcción |
+| Producto | Qué hace | Estado |
+| :-- | :-- | :-- |
+| **Avelia Loc** | Localización de juegos: traduce los textos con contexto, comprueba que nada se rompa (marcadores, desbordes, glosario, plurales) y los devuelve listos para Godot, Unity y Unreal. Con tu propia clave de IA, sin cobro por palabra. | En construcción |
+| **Avelia Clean** | Limpieza de voz: quita ruido, pitidos y siseo, deja el volumen de publicación y procesa carpetas enteras. | En construcción |
 
 ## Cómo trabajamos
 
