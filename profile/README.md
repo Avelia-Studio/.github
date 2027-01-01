@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/logo.png" width="170" alt="Avelia Studio">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/logo.jpg" width="170" alt="Avelia Studio">
 
 # Avelia Studio
 
