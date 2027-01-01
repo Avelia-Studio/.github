@@ -19,8 +19,8 @@
   <text x="66" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="bold" fill="#E8E5DB">tramavelo-ease</text>
   <text x="66" y="130" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">Easing curves and per-property keyframe tracks shared by</text><text x="66" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">the Tramavelo engine, the desktop app and the</text><text x="66" y="186" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#A8A398">authoring tools.</text>
   <g>
-    <rect x="66" y="231" width="160" height="32" rx="16" fill="none" stroke="#9B7BFF" stroke-width="1.5" opacity="0.9"/>
-    <text x="73" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9B7BFF" letter-spacing="1">PUBLIC LIBRARY</text>
-    <text x="244" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A8A398" letter-spacing="2">PUBLIC</text>
+    <rect x="66" y="231" width="180" height="32" rx="16" fill="none" stroke="#9B7BFF" stroke-width="1.5" opacity="0.9"/>
+    <text x="84" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9B7BFF" letter-spacing="1">PUBLIC LIBRARY</text>
+    <text x="278" y="253" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A8A398" letter-spacing="2">PUBLIC</text>
   </g>
 </svg>
