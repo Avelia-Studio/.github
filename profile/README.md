@@ -4,24 +4,24 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/banner.svg" width="100%" alt="Avelia Studio — desktop software, built one thing at a time">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/banner.svg?v=2" width="100%" alt="Avelia Studio — desktop software, built one thing at a time">
 
 ---
 
 ## Products
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg" width="100%" alt="Avelia Loc — game localization, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg?v=2" width="100%" alt="Avelia Loc — game localization, in development">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg" width="100%" alt="Avelia Clean — voice cleanup, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg?v=2" width="100%" alt="Avelia Clean — voice cleanup, in development">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg?v=2" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
 
 ## Engines and tools
 
 | | |
 | :-- | :-- |
-| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo.svg" width="100%" alt="tramavelo"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo-ease.svg" width="100%" alt="tramavelo-ease"> |
-| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-aetherglyph.svg" width="100%" alt="AetherGlyph"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-megacore.svg" width="100%" alt="megacore"> |
+| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo.svg?v=2" width="100%" alt="tramavelo"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo-ease.svg?v=2" width="100%" alt="tramavelo-ease"> |
+| <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-aetherglyph.svg?v=2" width="100%" alt="AetherGlyph"> | <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-megacore.svg?v=2" width="100%" alt="megacore"> |
 
 ## How we build
 
