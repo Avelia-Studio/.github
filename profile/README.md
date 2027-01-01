@@ -4,25 +4,25 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/banner.svg?v=4" width="100%" alt="Avelia Studio — desktop software, built one thing at a time">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/banner.svg?v=5" width="100%" alt="Avelia Studio — desktop software, built one thing at a time">
 
 ---
 
 ## Products
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg?v=4" width="100%" alt="Avelia Loc — game localization, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-loc.svg?v=5" width="100%" alt="Avelia Loc — game localization, in development">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg?v=4" width="100%" alt="Avelia Clean — voice cleanup, in development">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-avelia-clean.svg?v=5" width="100%" alt="Avelia Clean — voice cleanup, in development">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg?v=4" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tradrive.svg?v=5" width="100%" alt="Tra-DRIVE — ECU calibration suite, phase 1">
 
 ## Engines and tools
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo.svg?v=4" width="48%" alt="tramavelo — CPU renderer for glTF scenes"> <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo-ease.svg?v=4" width="48%" alt="tramavelo-ease — easing curves and keyframe tracks">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo.svg?v=5" width="48%" alt="tramavelo — CPU renderer for glTF scenes"> <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-tramavelo-ease.svg?v=5" width="48%" alt="tramavelo-ease — easing curves and keyframe tracks">
 
-<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-aetherglyph.svg?v=4" width="48%" alt="AetherGlyph — CPU-only C99 renderer"> <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-megacore.svg?v=4" width="48%" alt="megacore — civil mission planner and simulator">
+<img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-aetherglyph.svg?v=5" width="48%" alt="AetherGlyph — CPU-only C99 renderer"> <img src="https://raw.githubusercontent.com/Avelia-Studio/.github/main/profile/assets/card-megacore.svg?v=5" width="48%" alt="megacore — civil mission planner and simulator">
 
 </div>
 
